@@ -1,0 +1,71 @@
+{
+  "config": {
+    "num_requests": 20,
+    "num_step": 8,
+    "batch_sizes": [
+      2,
+      4,
+      6,
+      8
+    ]
+  },
+  "results": [
+    {
+      "strategy": "sequential",
+      "total_time_ms": 5116.986401000759,
+      "throughput": 11.403196222797886,
+      "avg_latency_ms": 255.83482695074053
+    },
+    {
+      "strategy": "batch_2",
+      "total_time_ms": 2582.3666699870955,
+      "throughput": 21.983710005165026,
+      "avg_latency_ms": 129.11833349935478
+    },
+    {
+      "strategy": "batch_4",
+      "total_time_ms": 1455.6167440023273,
+      "throughput": 39.07621991459385,
+      "avg_latency_ms": 72.78083720011637
+    },
+    {
+      "strategy": "batch_6",
+      "total_time_ms": 1487.8905010118615,
+      "throughput": 37.77159674168252,
+      "avg_latency_ms": 74.39452505059307
+    },
+    {
+      "strategy": "batch_8",
+      "total_time_ms": 1349.894884013338,
+      "throughput": 42.88482065202641,
+      "avg_latency_ms": 67.4947442006669
+    }
+  ],
+  "streaming_ttft": [
+    {
+      "text": "Hello, this is a test of the batch inference syste",
+      "first_chunk_ttft_ms": 269.08131199888885,
+      "first_chunk_audio_s": 1.88
+    },
+    {
+      "text": "The quick brown fox jumps over the lazy dog.",
+      "first_chunk_ttft_ms": 269.35633798711933,
+      "first_chunk_audio_s": 2.0
+    },
+    {
+      "text": "Testing multiple concurrent requests in batch mode",
+      "first_chunk_ttft_ms": 272.7583810046781,
+      "first_chunk_audio_s": 2.37
+    },
+    {
+      "text": "Production deployment requires high throughput.",
+      "first_chunk_ttft_ms": 250.6389250047505,
+      "first_chunk_audio_s": 2.43
+    },
+    {
+      "text": "Voice synthesis optimization benchmark running.",
+      "first_chunk_ttft_ms": 251.1057340016123,
+      "first_chunk_audio_s": 2.88
+    }
+  ]
+}

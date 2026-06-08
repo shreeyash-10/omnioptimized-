@@ -1,0 +1,24 @@
+{
+  "baseline": {
+    "throughput": 0.059806594102837535,
+    "latency_ms": 548.427876693313,
+    "ttft_ms": 548.427876693313
+  },
+  "batch_2": {
+    "throughput": 0.13673496059591317,
+    "latency_ms": 39.98002151638502,
+    "ttft_ms": 39.98002151638502
+  },
+  "batch_4": {
+    "throughput": 0.21947590681366416,
+    "latency_ms": 49.81564260087907,
+    "ttft_ms": 49.81564260087907
+  },
+  "concurrent": {
+    "total_time_s": 3.4274388840130996,
+    "total_audio_s": 7.96,
+    "throughput": 0.03870723042954181,
+    "avg_latency_ms": 3414.748875751684,
+    "max_latency_ms": 3427.070377016207
+  }
+}

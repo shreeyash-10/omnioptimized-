@@ -1,0 +1,39 @@
+# Model files\n*.pth
+*.pt
+*.bin
+model.safetensors
+pytorch_model.bin
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Distribution
+build/
+dist/
+*.egg-info/
+
+# Audio files (generated samples - too large)
+
+# Logs
+*.log
+monitoring_logs/
+
+# Environment
+.env
+.venv
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+
+# Generated audio samples

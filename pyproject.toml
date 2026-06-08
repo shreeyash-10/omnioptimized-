@@ -1,0 +1,36 @@
+[project]
+name = "autoresearch-inference"
+version = "0.1.0"
+description = "Autonomous inference optimization for OmniVoice"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4",
+    "torchaudio>=2.4",
+    "transformers>=5.3.0",
+    "numpy",
+    "pandas",
+    "soundfile",
+    "librosa",
+    "tqdm",
+    "psutil",
+    "pynvml",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "black",
+    "ruff",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "I"]
