@@ -1,0 +1,20 @@
+=== CRITICAL TRAINING MONITORING ===
+Timestamp: 2026-06-07 20:07
+
+ISSUE RESOLVED: Disk space freed (18GB)
+- Linked cache to /mnt/data2 (107GB free)
+- Dataset downloading: 2% started
+
+TMUX SESSIONS PROTECTED:
+=======================
+✓ hindi_tts - preparing 27GB dataset
+✓ optimization - benchmarking
+✓ omnimonitoring - this session
+
+STATUS: DOWNLOADING (slow start)
+
+Will monitor continuously without interruption.
+Time estimate: 15-20 min for full dataset prep
+Training will start automatically after prep.
+
+DO NOT CLOSE ANY TMUX SESSIONS.

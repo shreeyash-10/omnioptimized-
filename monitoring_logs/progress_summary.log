@@ -1,0 +1,21 @@
+=== CONTINUOUS MONITORING - TRAINING ACTIVE ===
+Timestamp: 2026-06-07 20:00
+
+STATUS: PREPARING 27GB DATASET
+===============================
+- Progress: 19% (3002/15440 samples)
+- Dataset: Shekharmeena Hindi TTS (27GB)
+- Session: hindi_tts tmux (ACTIVE)
+
+TMUX SESSIONS PRESERVED:
+=======================
+1. hindi_tts - preparing data then training
+2. optimization - benchmarking
+3. omnimonitoring - this session
+
+DO NOT STOP UNTIL:
+- Full 27GB dataset prepared
+- Karpathy training complete
+- All checkpoints saved
+
+Monitoring continues every 30s...

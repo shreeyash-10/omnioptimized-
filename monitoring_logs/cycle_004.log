@@ -1,0 +1,24 @@
+=== MONITORING CYCLE - 2026-06-07 19:49 ===
+
+TRAINING (hindi_tts session):
+=============================
+- Iteration: 200/??? 
+- Loss: 5.5991 (improved from 7.88)
+- BPB: 8.0778
+- Time: 93.1s elapsed
+- GPU: 99% utilization, 2100MiB
+- Status: RUNNING ✓
+
+OPTIMIZATION (optimization session):
+====================================
+- Model loading for INT8 quantization
+- Weights loading: multiple passes
+- Status: LOADING
+
+BASELINE RESULTS (from optimization_results.md):
+================================================
+- TTFT: 69.6ms (num_steps=2) ✓ TARGET MET
+- Batch speedup: 3.72x
+- CUDA Graphs: 2x speedup
+
+REFRESHING...

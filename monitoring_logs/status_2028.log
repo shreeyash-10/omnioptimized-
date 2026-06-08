@@ -1,0 +1,19 @@
+=== TRAINING MONITORING - ACTIVE DOWNLOAD ===
+Timestamp: 2026-06-07 20:28
+
+DOWNLOAD STATUS:
+===============
+- Progress: 50% (20/40 files)
+- Dataset: Hindi TTS (27GB)
+- Location: /mnt/data/hindi_tts (cached)
+
+TMUX SESSIONS PRESERVED:
+=======================
+✓ hindi_tts - downloading then training
+✓ omnimonitoring - this session (previously optimization merged)
+
+ESTIMATE: ~7 more minutes for download completion
+Then training will begin automatically.
+
+DO NOT CLOSE TMUX.
+Monitoring every 60 seconds...

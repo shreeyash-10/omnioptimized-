@@ -1,0 +1,49 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Creating vocabulary from dataset...
+Building vocab:   0%|          | 0/15440 [00:00<?, ?it/s]Building vocab:   0%|          | 0/15440 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "/home/ubuntu/autoresearch/train_streaming.py", line 39, in <module>
+    for sample in tqdm(dataset, desc="Building vocab"):
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/tqdm/std.py", line 1181, in __iter__
+    for obj in iterable:
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/datasets/arrow_dataset.py", line 2765, in __iter__
+    formatted_output = format_table(
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/datasets/formatting/formatting.py", line 658, in format_table
+    return formatter(pa_table, query_type=query_type)
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/datasets/formatting/formatting.py", line 411, in __call__
+    return self.format_row(pa_table)
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/datasets/formatting/formatting.py", line 460, in format_row
+    row = self.python_features_decoder.decode_row(row)
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/datasets/formatting/formatting.py", line 224, in decode_row
+    return self.features.decode_example(row, token_per_repo_id=self.token_per_repo_id) if self.features else row
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/datasets/features/features.py", line 2213, in decode_example
+    return {
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/datasets/features/features.py", line 2214, in <dictcomp>
+    column_name: decode_nested_example(feature, value, token_per_repo_id=token_per_repo_id)
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/datasets/features/features.py", line 1517, in decode_nested_example
+    return schema.decode_example(obj, token_per_repo_id=token_per_repo_id) if obj is not None else None
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/datasets/features/audio.py", line 184, in decode_example
+    from ._torchcodec import AudioDecoder
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/datasets/features/_torchcodec.py", line 2, in <module>
+    from torchcodec.decoders import AudioDecoder as _AudioDecoder
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/torchcodec/__init__.py", line 12, in <module>
+    from . import decoders, encoders, samplers, transforms  # noqa
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/torchcodec/decoders/__init__.py", line 7, in <module>
+    from .._core import AudioStreamMetadata, VideoStreamMetadata
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/torchcodec/_core/__init__.py", line 8, in <module>
+    from ._metadata import (
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/torchcodec/_core/_metadata.py", line 15, in <module>
+    from torchcodec._core.ops import (
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/torchcodec/_core/ops.py", line 38, in <module>
+    load_torchcodec_shared_libraries()
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/torchcodec/_internally_replaced_utils.py", line 111, in load_torchcodec_shared_libraries
+    raise RuntimeError(
+RuntimeError: Could not load libtorchcodec. Likely causes:
+          1. FFmpeg is not properly installed in your environment. We support
+             versions 4, 5, 6, 7, and 8, and we attempt to load libtorchcodec
+             for each of those versions. Errors for versions not installed on
+             your system are expected; only the error for your installed FFmpeg
+             version is relevant. On Windows, ensure you've installed the
+             "full-shared" version which ships DLLs.
+          2. The PyTorch version (2.9.1+cu128) is not compatible with
+             this version of

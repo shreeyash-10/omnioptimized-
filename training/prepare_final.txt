@@ -1,0 +1,26 @@
+`trust_remote_code` is not supported anymore.
+Please check that the Hugging Face dataset 'Shekharmeena/Single-speaker-female-hindi-high-quality' isn't based on a loading script and remove `trust_remote_code`.
+If the dataset is based on a loading script, please ask the dataset author to remove it and convert it to a standard format like Parquet.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Downloading Hindi TTS dataset...
+Downloading data:   0%|          | 0/40 [00:00<?, ?files/s]Downloading data:  52%|█████▎    | 21/40 [00:17<00:16,  1.17files/s]Downloading data:  55%|█████▌    | 22/40 [00:31<00:30,  1.68s/files]Downloading data:  57%|█████▊    | 23/40 [00:56<01:01,  3.61s/files]Downloading data:  60%|██████    | 24/40 [01:06<01:09,  4.33s/files]Downloading data:  62%|██████▎   | 25/40 [01:26<01:34,  6.32s/files]Downloading data:  65%|██████▌   | 26/40 [01:56<02:21, 10.09s/files]Downloading data:  68%|██████▊   | 27/40 [02:17<02:38, 12.21s/files]Downloading data:  70%|███████   | 28/40 [02:33<02:35, 12.98s/files]Downloading data:  72%|███████▎  | 29/40 [02:48<02:26, 13.31s/files]Downloading data:  75%|███████▌  | 30/40 [03:05<02:23, 14.33s/files]Downloading data:  78%|███████▊  | 31/40 [03:23<02:16, 15.15s/files]Downloading data:  80%|████████  | 32/40 [03:41<02:08, 16.12s/files]Downloading data:  82%|████████▎ | 33/40 [03:55<01:48, 15.45s/files]Downloading data:  85%|████████▌ | 34/40 [04:08<01:28, 14.78s/files]Downloading data:  88%|████████▊ | 35/40 [04:18<01:07, 13.41s/files]Downloading data:  90%|█████████ | 36/40 [04:40<01:03, 15.83s/files]Downloading data:  92%|█████████▎| 37/40 [05:05<00:55, 18.50s/files]/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:718: UserWarning: Not enough free disk space to download the file. The expected file size is: 474.12 MB. The target location /home/ubuntu/.cache/huggingface/hub/datasets--Shekharmeena--Single-speaker-female-hindi-high-quality/blobs only has 315.67 MB free disk space.
+  warnings.warn(
+Downloading data:  92%|█████████▎| 37/40 [05:23<00:26,  8.73s/files]
+/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:718: UserWarning: Not enough free disk space to download the file. The expected file size is: 499.63 MB. The target location /home/ubuntu/.cache/huggingface/hub/datasets--Shekharmeena--Single-speaker-female-hindi-high-quality/blobs only has 0.00 MB free disk space.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ubuntu/autoresearch/prepare_hindi_tts.py", line 208, in <module>
+    main()
+  File "/home/ubuntu/autoresearch/prepare_hindi_tts.py", line 182, in main
+    train_dataset, test_dataset = download_hindi_dataset()
+  File "/home/ubuntu/autoresearch/prepare_hindi_tts.py", line 60, in download_hindi_dataset
+    dataset = load_dataset(
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/datasets/load.py", line 1718, in load_dataset
+    builder_instance.download_and_prepare(
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/datasets/builder.py", line 890, in download_and_prepare
+    self._download_and_prepare(
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/datasets/builder.py", line 929, in _download_and_prepare
+    split_generators: list[SplitGenerator] = self._split_generators(dl_manager, **split_generators_kwargs)
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/datasets/packaged_modules/parquet/parquet.py", line 119, in _split_generators
+    data_files = dl_manager.download(self.config.data_files)
+  File "/home/ubuntu/autoresearch/.venv/lib/python3.10/site-packages/datasets/download/download_manager.

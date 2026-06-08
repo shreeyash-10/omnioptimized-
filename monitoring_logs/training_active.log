@@ -1,0 +1,19 @@
+=== TRAINING ACTIVE - MONITORING ===
+Timestamp: 2026-06-07 20:37
+
+TRAINING STATUS:
+===============
+✓ Dataset: 27GB (15440 samples)
+✓ Model: 57.3M parameters  
+✓ Epoch: 1/3 (9% complete)
+✓ Loss: 2.77 (improving)
+✓ Speed: ~25 samples/sec
+✓ Session: hindi_tts TMUX
+
+ESTIMATES:
+- Epoch 1: ~10 min remaining
+- Total: ~30 min for 3 epochs
+- Checkpoint saves: every 1000 steps
+
+DO NOT CLOSE TMUX SESSIONS.
+Monitoring continues...

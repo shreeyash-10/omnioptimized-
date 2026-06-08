@@ -1,0 +1,18 @@
+=== RESTART LOG ===
+Timestamp: 2026-06-07 18:56:00
+
+STATUS: Both processes RESTARTED successfully
+- hindi_tts: Session created, downloading (28GB)
+- optimization: Session created, pip installing
+
+TMUX SESSIONS ACTIVE:
+=====================
+- hindi_tts (new)
+- optimization (new)  
+- omnimonitoring (existing)
+
+NOTE: Will NOT kill any tmux sessions going forward.
+
+Current Progress:
+- Hindi TTS: 28GB (up from 25GB - actively downloading)
+- Opt venv: torch installed, transformers/accelerate pending
